@@ -25,6 +25,20 @@ Todo funciona **sin conexión**, salvo la búsqueda.
 
 Es una app a medida para un lector, de uso personal, y no está en tiendas. Los textos son copias para consulta personal y no se distribuyen.
 
+## Capturas
+
+![Búsqueda por significado en Ubuntu](capturas/busqueda-escritorio.png)
+
+<p align="center">
+  <img src="capturas/lectura-telefono.png" width="30%" alt="Lectura en el teléfono">
+  &nbsp;
+  <img src="capturas/hoy-claro.png" width="30%" alt="Lecturas del día, tema claro">
+  &nbsp;
+  <img src="capturas/hoy-oscuro.png" width="30%" alt="Lecturas del día, tema oscuro">
+</p>
+
+Las capturas son de la interfaz real de la app. Para no publicar textos con derechos de autor, el contenido es de la Biblia Torres Amat (1825, dominio público), y los resultados de la búsqueda son un ejemplo armado con esa Biblia, no una respuesta del buscador.
+
 ## Arquitectura
 
 ```mermaid
@@ -86,6 +100,10 @@ La app tiene además unos 450 tests automatizados (lector, notas, liturgia, refe
 - Búsqueda semántica híbrida en producción, evaluada con datos y no a ojo.
 - Infraestructura en la nube diseñada para operar dentro de planes gratuitos.
 - Manejo cuidadoso de derechos de autor: el código y el contenido están separados, y ningún texto de terceros se publica.
+
+## Contacto
+
+Si necesitás una app parecida (lectura, consulta y búsqueda sobre una biblioteca de documentos propia), escribime por [LinkedIn](https://www.linkedin.com/in/santino-giampietro/).
 
 ---
 
