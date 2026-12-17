@@ -29,9 +29,9 @@ No está en tiendas: la app se pasa en persona entre gente que se conoce, y tene
 ## Demo
 
 <p align="center">
-  <a href="video/demo-solo-dios-basta.mp4"><img src="video/portada.jpg" width="30%" alt="Ver la demo de la app"></a>
+  <img src="video/demo.gif" width="300" alt="Recorrido por la app">
   <br>
-  <a href="video/demo-solo-dios-basta.mp4">▶ Ver la demo (43 s)</a>
+  <sub>El video en alta calidad, para descargar: <a href="video/demo-solo-dios-basta.mp4?raw=true">demo-solo-dios-basta.mp4</a> (43 s, 9 MB)</sub>
 </p>
 
 Un recorrido por la app: tarjetas de Descubrí, las lecturas del día, la Biblia, la búsqueda por significado, los documentos de la Iglesia, la comunidad y el cambio de tema. Está grabado desde la interfaz real; las tarjetas, los resultados y los mensajes son de ejemplo, con la Biblia Torres Amat (1825) y pinturas de Gustave Doré, ambas de dominio público.
