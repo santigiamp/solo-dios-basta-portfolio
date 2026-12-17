@@ -26,6 +26,16 @@ La lectura funciona **sin conexión**; la búsqueda y el chat usan la nube.
 
 No está en tiendas: la app se pasa en persona entre gente que se conoce, y tenerla es ser parte de la comunidad. Los textos no forman parte del código ni se publican.
 
+## Demo
+
+<p align="center">
+  <a href="video/demo-solo-dios-basta.mp4"><img src="video/portada.jpg" width="30%" alt="Ver la demo de la app"></a>
+  <br>
+  <a href="video/demo-solo-dios-basta.mp4">▶ Ver la demo (43 s)</a>
+</p>
+
+Un recorrido por la app: tarjetas de Descubrí, las lecturas del día, la Biblia, la búsqueda por significado, los documentos de la Iglesia, la comunidad y el cambio de tema. Está grabado desde la interfaz real; las tarjetas, los resultados y los mensajes son de ejemplo, con la Biblia Torres Amat (1825) y pinturas de Gustave Doré, ambas de dominio público.
+
 ## Capturas
 
 ![Búsqueda por significado en Ubuntu](capturas/busqueda-escritorio.png)
