@@ -33,9 +33,19 @@ No está en tiendas: la app se pasa en persona entre gente que se conoce, y tene
 <p align="center">
   <img src="capturas/lectura-telefono.png" width="30%" alt="Lectura en el teléfono">
   &nbsp;
+  <img src="capturas/biblia-claro.png" width="30%" alt="Libros de la Biblia, tema claro">
+  &nbsp;
+  <img src="capturas/ajustes-oscuro.png" width="30%" alt="Ajustes, tema oscuro">
+</p>
+
+La interfaz no usa cajas: cada sección se separa con una línea fina que toma los colores del logo, del ámbar al azul. Hay tres temas: claro, oscuro y rosa.
+
+<p align="center">
   <img src="capturas/hoy-claro.png" width="30%" alt="Lecturas del día, tema claro">
   &nbsp;
   <img src="capturas/hoy-oscuro.png" width="30%" alt="Lecturas del día, tema oscuro">
+  &nbsp;
+  <img src="capturas/hoy-rosa.png" width="30%" alt="Lecturas del día, tema rosa">
 </p>
 
 Las capturas son de la interfaz real de la app. Para no publicar textos con derechos de autor, el contenido es de la Biblia Torres Amat (1825, dominio público), y los resultados de la búsqueda son un ejemplo armado con esa Biblia, no una respuesta del buscador.
